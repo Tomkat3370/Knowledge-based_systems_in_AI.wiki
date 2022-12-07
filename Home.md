@@ -5,3 +5,4 @@
 
 ## Contents
  **Title** ............................................................... [Home]((https://github.com/Tomkat3370/Knowledge-based_systems_in_AI/wiki))
+ **Project Plan** ........................................................ [Plan]((https://github.com/Tomkat3370/Knowledge-based_systems_in_AI/wiki/Plan))

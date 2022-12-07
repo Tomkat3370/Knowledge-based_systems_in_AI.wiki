@@ -1,5 +1,5 @@
-Welcome to the Knowledge-based_systems_in_AI wiki!
-This is a collaborative repository by Kate Gordon and Sarah Cunningham.
+<h>CO652 Knowledge-Based Systems in Artificial Intelligence</h>
+<h3>by Kate Gordon and Sarah Cunningham</h3>
 
 <h2>Contents</h2>
 <b>Title</b> ................... Home
